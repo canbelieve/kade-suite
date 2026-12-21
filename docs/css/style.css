@@ -29,3 +29,4 @@ a{color:inherit}.container{width:min(1160px,calc(100% - 32px));margin:auto}.site
 /* Preserve each hero screenshot's native aspect ratio at responsive widths. */
 .product-shot img { height: auto; }
 .document-card code { overflow-wrap: anywhere; word-break: break-word; }
+.guide-article h1{margin:.25em 0 .45em}.guide-article h2{margin-top:32px}.guide-article ol,.guide-article ul{padding-left:22px;color:var(--muted)}.guide-article li{margin:8px 0}.guide-article a:not(.button){color:#9beee4}.guide-links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}.guide-links .panel{padding:21px}.guide-links h2{font-size:21px;margin:0 0 9px}.guide-links p{color:var(--muted)}.guide-links .button{margin-top:8px}@media(max-width:920px){.guide-links{grid-template-columns:1fr}}

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Archivio fatture elettroniche XML e P7M | KAde Suite</title>
+  <meta name="description" content="Guida all’archivio locale delle fatture elettroniche con KAde Suite: sincronizzazione, download P7M, XML, PDF di consultazione e limiti del modulo SDI.">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://canbelieve.github.io/kade-suite/guide/archivio-fatture-elettroniche-sdi.html">
+  <meta name="theme-color" content="#07101d">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="KApps">
+  <meta property="og:title" content="Archivio fatture elettroniche XML e P7M | KAde Suite">
+  <meta property="og:description" content="Sincronizza le fatture disponibili nel servizio supportato e gestisci localmente originali P7M, XML e PDF di consultazione.">
+  <meta property="og:url" content="https://canbelieve.github.io/kade-suite/guide/archivio-fatture-elettroniche-sdi.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="../assets/favicon-32.png">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="kade-page">
+  <header class="site-header"><div class="container header-inner"><a class="brand" href="https://canbelieve.github.io/"><span class="brand-mark">K</span>KApps</a><nav class="nav" aria-label="Navigazione principale"><a href="../">KAde Suite</a><a class="active" href="./">Guide</a><a href="../professionisti.html">Professionisti</a><a href="https://chromewebstore.google.com/detail/kade-suite/hblajdcobjpapcgbkgjkkmnklhofilia">Chrome Web Store</a></nav></div></header>
+  <main class="container document-page"><article class="panel document-card guide-article">
+    <a class="back-link" href="./">← Tutte le guide</a>
+    <p class="eyebrow">GUIDA FATTURE ELETTRONICHE</p>
+    <h1>Archivio locale di fatture elettroniche, XML e P7M</h1>
+    <p>Il modulo SDI di KAde Suite lavora sulle fatture rese disponibili nel servizio dell’Agenzia delle Entrate chiamato <strong>“Fatture elettroniche”</strong>. Non è attualmente integrato con il portale <strong>“Fatture e Corrispettivi”</strong> per le posizioni IVA. Sono due ambiti distinti: un errore di accesso nel secondo servizio non dimostra che la sessione o il modulo SDI funzionino allo stesso modo.</p>
+    <h2>Sincronizza e scarica</h2>
+    <ol>
+      <li>Accedi al servizio dell’Agenzia delle Entrate già supportato e seleziona il profilo per cui hai titolo ad operare.</li>
+      <li>Apri il modulo SDI di KAde Suite, scegli l’intervallo di date e, se serve, filtra per fornitore.</li>
+      <li>Avvia <strong>Sync AdE</strong> per aggiornare l’elenco locale delle fatture che il servizio rende accessibili.</li>
+      <li>Usa <strong>Scarica nuove</strong> oppure seleziona le righe che ti interessano e scaricale. L’archivio distingue gli stati nuova, letta e scaricata.</li>
+      <li>Ripeti la sincronizzazione con altri intervalli quando devi ampliare il periodo coperto dall’archivio locale.</li>
+    </ol>
+    <h2>Che cosa viene salvato</h2>
+    <p>Quando disponibile, KAde Suite scarica il file originale, mantiene l’eventuale P7M e lavora localmente sull’XML per creare un PDF FatturaPA utile alla lettura. I file e gli stati restano separati per codice fiscale della posizione attiva, nella cartella <code>Download/KAdeSuite/&lt;CF&gt;/SDI</code>.</p>
+    <p>Puoi consultare l’XML o il PDF senza confondere le copie con l’originale. Il PDF è una rappresentazione per la consultazione: non sostituisce il file originale e non costituisce un servizio di conservazione digitale a norma. Conserva l’originale e gestisci la conservazione secondo gli obblighi applicabili alla tua attività.</p>
+    <h2>Che cosa non copre il modulo</h2>
+    <ul>
+      <li>KAde Suite non accede tramite questo modulo al portale “Fatture e Corrispettivi” usato per le posizioni IVA.</li>
+      <li>Non invia fatture al Sistema di Interscambio, non emette documenti e non svolge la conservazione a norma.</li>
+      <li>Non supera deleghe o autorizzazioni mancanti e non recupera fatture che il servizio non mostra al profilo attivo.</li>
+    </ul>
+    <h2>Se una fattura non appare nell’archivio</h2>
+    <p>Controlla il servizio aperto, il profilo selezionato, l’intervallo e gli eventuali filtri. Poi sincronizza di nuovo e consulta il log operativo. Se il servizio ufficiale non rende disponibile il documento, oppure richiede una delega o un’adesione non presente, contatta l’assistenza dell’Agenzia o il tuo intermediario autorizzato.</p>
+    <p>Per informazioni ufficiali su consultazione, accessi e file XML/P7M puoi visitare <a href="https://assistenzafe.agenziaentrate.gov.it/FatturazioneUIKIT/fatture-e-corrispettiviassistenza-on-line-9.html">Info e assistenza per le fatture elettroniche</a>.</p>
+    <div class="notice">Non caricare fatture o dati fiscali su servizi di conversione non necessari. KAde Suite genera localmente il PDF di consultazione e non invia i documenti allo sviluppatore.</div>
+    <p><a href="../">Scopri KAde Suite</a> · <a href="quietanze-f24-cassetto-fiscale.html">Guida alle quietanze F24</a> · <a href="../privacy.html">Privacy</a></p>
+  </article></main>
+  <footer class="container footer"><span>© 2026 KApps · KAde Suite</span><span><a href="../">Home</a> · <a href="./">Guide</a> · <a href="../professionisti.html">Professionisti</a> · <a href="../privacy.html">Privacy</a> · <a href="../license.html">Licenza</a></span></footer>
+  <script src="../js/app.js"></script>
+</body>
+</html>
