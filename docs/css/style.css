@@ -28,3 +28,4 @@ a{color:inherit}.container{width:min(1160px,calc(100% - 32px));margin:auto}.site
 .button.primary,.button.purple{background:linear-gradient(180deg,var(--brand),var(--brand2));border-color:#25c7b5;box-shadow:0 14px 30px rgba(13,128,116,.27)}.footer a{color:#c9d6e8}.product-hero .hero-actions{justify-content:flex-start!important}
 /* Preserve each hero screenshot's native aspect ratio at responsive widths. */
 .product-shot img { height: auto; }
+.document-card code { overflow-wrap: anywhere; word-break: break-word; }
